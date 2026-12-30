@@ -3,26 +3,29 @@ requires = ["setuptools>=65", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "confide-pii-build"
-version = "0.1.0.dev1"
-description = "Local dictionary builder for CONFIDE PII"
+name = "confide-pii-wide"
+version = "0.2.0a1"
+description = "Offline draft masking for English, Russian and Ukrainian transcripts. Experimental wide mode for human review."
 readme = "README.md"
 authors = [{name = "Gleb Kalinin", email = "glebis@gmail.com"}]
 license = {file = "LICENSE"}
-classifiers = ["License :: OSI Approved :: MIT License", "Private :: Do Not Upload"]
+classifiers = ["License :: OSI Approved :: MIT License", "Development Status :: 3 - Alpha", "Programming Language :: Python :: 3"]
 requires-python = ">=3.9"
 dependencies = []
 
 [project.urls]
+Issues = "https://github.com/glebis/confide-pii/issues"
+Changelog = "https://github.com/glebis/confide-pii/blob/main/CHANGELOG.md"
 Repository = "https://github.com/glebis/confide-pii"
 
 [project.scripts]
+confide-pii-wide = "confide_pii_wide.__main__:main"
 confide-pii-build = "confide_pii_build.__main__:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
-packages = ["confide_pii_build"]
+packages = ["confide_pii_build","confide_pii_wide"]
 include-package-data = false
 
 [tool.setuptools.package-data]
-confide_pii_build = ["sources.json", "NOTICES.md"]
+confide_pii_build = ["sources.json", "preview.json", "NOTICES.md"]

@@ -1,3 +1,5 @@
+> Historical builder notes. For the experimental wide preview see [the preview guide](preview.md) and [acceptance](acceptance.md).
+
 # Local build and integrity checks
 
 Install the builder as described in the [README](../README.md). Use a fresh private directory outside the checkout. Allow several hundred MB of working space. POSIX sort is required. The offline step uses a temporary workspace, then moves verified outputs into a new directory.

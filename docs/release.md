@@ -1,3 +1,5 @@
+> Historical exact-version publication gate. The experimental wide preview has [separate review results](acceptance.md).
+
 # Distribution decision
 
 **Hold publication.** The [six-source decision matrix](source-decisions.md) records four local recipes, two outstanding source decisions and the separately versioned fallback proposal. A local build reduces the material distributed by the code repository. Downloading a source does not confer rights over an adaptation.

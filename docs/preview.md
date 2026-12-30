@@ -1,0 +1,20 @@
+# Wide preview provenance · 0.2.0a1
+
+This experimental preview supplies source code and build recipes. It runs independently once the permitted pinned inputs have been fetched and converted. No archived scanner, private test materials, remote inference or pretrained weights are required. Historical documents on this branch describe the legacy scanner and the main-branch preparation work.
+
+## Runtime
+
+The code license in the original CONFIDE scanner (lines 39–59 at source revision `c2732ddf99eaefeafb8651fbae0e48c4cb734c9f`) is MIT, copyright 2026 Gleb Kalinin and CONFIDE contributors. The original names report explicitly distinguishes hand-authored Ukrainian forms from the imported vocabulary. We checked the grammar against the project's editable sections, original language fragments, source builders and named data transformations. Short Ukrainian forms and irregular inflections occur in the original discovery code. The Slavic alias rules have a separate authored language fragment. The new paired-roles pattern is original context logic. The license covers this code, including authored grammatical choices. It grants no blanket rights over dictionary inputs.
+
+The audit checked 245 versioned source and documentation files against their Git blob identities. Of 1,793 top-level assignments containing string or byte literals in the private development reference, 1,772 matched original assignment expressions in the first pass. Four further grammar expressions matched after checking the specific editable sections individually. One was the new context rule. The remaining 16 were the late data blocks. We removed all 16 plus the three stopword lists and 17 WordNet sets found within the original grammar. Matching an editable section identifies a code source. The separate data inventory and transformation review determine how dictionary-derived content is handled. This engineering review covers the source-only package. It does not clear redistribution of dictionaries.
+
+The resulting runtime reads verified bytes directly. It loads its own packaged Python module and never adds the data path to the module search path. There is no old scanner command, narrow option, web service or telemetry. Use the entry points in the README. The snapshot is validated on initialization. Checksums guard accidental corruption and substitutions relative to a trusted wheel, not a compromised installation.
+
+## Licensed data
+
+See [notices](../src/confide_pii_build/NOTICES.md), [originals](../src/confide_pii_build/sources.json) and [27 required local files](../src/confide_pii_build/preview.json). Fetch alone retrieves 18 pinned files. The two historical held records in the source manifest are excluded from acquisition and conversion. No Faker or CAAGRI-derived table is present. Keep both original and generated files private.
+
+- Mimesis core given names and surnames, Census rank subsets and НЭН spellings are combined only in memory. Direct НЭН links supply 9,663 alias pairs. The resulting sets have 6,708 primary, 20,553 supplemental and 48,420 family spellings. Other Mimesis locales supply spelling flags. Census flags exclude current known forms.
+- The MIT Mimesis male fields provide inputs for 1,300 original rule-generated Russian and Ukrainian patronymic candidates. Regular suffixes can overgenerate, and irregular or vowel-final stems can be missed. No original list was reconstructed from held data.
+- The runtime keeps WordNet and Hunspell class tables physically separate, with the appropriate source-specific readers. OpenCorpora and UniMorph adaptations retain their ShareAlike conditions. The Ukrainian VESUM archive is excluded. Keep the verified originals, notices, transformations and all applicable licenses. No generated data are included in the wheel or repository.
+- Before redistributing any original or generated dictionaries, repeat the rights review for the final artifact and scope, including any MPL source and availability duties, WordNet notices, attribution and ShareAlike conditions. The release assets contain source, build instructions and notices only. No data redistribution is authorized by the code license.

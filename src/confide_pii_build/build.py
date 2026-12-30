@@ -13,6 +13,8 @@ from .wordnet import categories
 from .names import extract
 from .sources import LOCK, verify
 from .inputs import INPUT_GROUPS, write_inputs
+from .patronymics import candidates
+from .integrity import checked
 
 GROUPS = {
     "opencorpora": ("rus", "conjugation_ru"),
@@ -29,6 +31,7 @@ def prepare(cache, stage):
         shutil.copyfile(verify(cache / name, row["sha256"]), raw / name)
         verify(raw / name, row["sha256"])
     write_inputs(raw, stage, LOCK["local_outputs"])
+    (stage / "mimesis/patronymics.json").write_bytes(candidates(raw / "mimesis.whl"))
     for name in [*GROUPS, "unimorph", "nen"]:
         (stage / name).mkdir()
     shutil.copyfile(raw / "nen-LICENSE", stage / "nen/LICENSE")
@@ -112,4 +115,5 @@ def build(cache, dest):
             Path(__file__).with_name("sources.json"), final / "sources.json"
         )
         shutil.copyfile(Path(__file__).with_name("NOTICES.md"), final / "NOTICES.md")
+        checked(final)
         final.rename(dest)

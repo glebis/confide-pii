@@ -2,9 +2,20 @@
 
 **Usable for limited local review. No parity or public release approval.** Compare the entire draft against the unmasked original before sharing. Names and other identifiers can remain exposed. Incorrect masks can change meaning.
 
-## Verified
+## Reproduce the private wheel
 
-- Two independently built 26-member wheels were byte-identical with SOURCE_DATE_EPOCH=1750000000. SHA-256 `f87e8ba1d756452b6aeb867c01776a3f2c3d126f88aca928caa7a64420facc79`. Two full offline conversions of the same pinned inputs produced identical 27-file data directories.
+- **Build commit** `abc361e2c008c353d3a461763b00b2101269510d`
+- **Wheel SHA-256** `8a731bd872629aef2e1b74cd44e2df7200b913b41548fb5bca3471deb4d1176e`
+
+Use these pins from the branch tip before checking out the build commit. The follow-up commit records these values in this report, which is outside the wheel.
+
+Two fresh checkouts produced byte-identical 26-member wheels on Python 3.10.10 with `SOURCE_DATE_EPOCH=1750000000`. Only the README metadata and wheel record changed from the previous review package. A fresh installation passed 19 offline tests, the README example and the three-language API checks with sockets blocked. Missing and damaged data were rejected.
+
+## Prior verification of the same runtime and builder
+
+The following results carry over from the previous package with byte-identical code and source manifests. We did not rerun the research benchmarks for the README update.
+
+- Two full offline conversions of the same pinned inputs produced identical 27-file data directories.
 - Clean wheel installations on macOS arm64 with Python 3.9.6, 3.10.10 and 3.14.2 passed 19 offline tests each and masked fictional English, Russian and Ukrainian names with network activity blocked in the API check. The narrow keyword and CLI switch were rejected. Missing input directories, a damaged dictionary and a damaged license failed closed. The installed CLI printed the warning on stderr.
 - On Python 3.10.10 the unchanged private reference harness passed 156/156 on the development source. An additional comparison replayed 1,367 in-process wide detection calls through the installed wheel with zero differences. Tests of legacy narrow behavior, original file structure, private internals and historical subprocess commands remained on the reference. Those interfaces are outside this package.
 - The installed wheel matched the development reference on all typed spans and reasons over the 12,960 fictional calls, 60 stress cases and 12 separate development cases. Those tests compare to the distinct development version. Frozen v5.9 differs as described below. The 2,160 historical Study 15 examples were unavailable and are excluded. No synthetic tests are distributed.

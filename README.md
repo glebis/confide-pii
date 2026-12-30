@@ -4,6 +4,8 @@
 
 **Find likely personal information in a transcript and make a masked draft for human review.** CONFIDE runs locally on English, Russian and Ukrainian text. It can also show the character ranges and rules behind each proposed mask.
 
+[CONFIDE Desktop](https://confide-app.salient.community/) · [CONFIDE-Bench](https://confide.salient.community/) · [Toolkit](https://confide.salient.community/toolkit)
+
 [Results](#what-the-tests-show) · [Reproduce](evals/README.md) · [Install with an agent](#install-with-an-agent) · [Manual setup](#manual-setup) · [Report a problem](#help-and-feedback)
 
 **Fictional input**

@@ -3,9 +3,9 @@ requires = ["setuptools>=65", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "confide-pii-build"
-version = "0.1.0.dev1"
-description = "Local dictionary builder for CONFIDE PII"
+name = "confide-pii-wide"
+version = "0.2.0a1"
+description = "Private offline wide-only review draft for CONFIDE PII"
 readme = "README.md"
 authors = [{name = "Gleb Kalinin", email = "glebis@gmail.com"}]
 license = {file = "LICENSE"}
@@ -17,12 +17,13 @@ dependencies = []
 Repository = "https://github.com/glebis/confide-pii"
 
 [project.scripts]
+confide-pii-wide = "confide_pii_wide.__main__:main"
 confide-pii-build = "confide_pii_build.__main__:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
-packages = ["confide_pii_build"]
+packages = ["confide_pii_build","confide_pii_wide"]
 include-package-data = false
 
 [tool.setuptools.package-data]
-confide_pii_build = ["sources.json", "NOTICES.md"]
+confide_pii_build = ["sources.json", "preview.json", "NOTICES.md"]

@@ -25,3 +25,6 @@ __pycache__/
 !/src/confide_pii_build/NOTICES.md
 !/tests/inspect_wheel.py
 !/tools/audit_sources.py
+!/src/confide_pii_build/preview.json
+!/src/confide_pii_wide/*.py
+!/tools/package_preview.py

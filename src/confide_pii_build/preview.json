@@ -1,0 +1,110 @@
+{
+  "NOTICES.md": [
+    4874,
+    "e77144692c3681dd5e3aa8fb5346cfa1b600593a8fa234a360e1eb717e0852b0"
+  ],
+  "census/spellings.json": [
+    2668662,
+    "ac0f9a2120ecce2526eb45d68dd2e94b45778d664c90d60b1d30b87bea42c4be"
+  ],
+  "hunspell/MPL-1.1.txt": [
+    25755,
+    "f849fc26a7a99981611a3a370e83078deb617d12a45776d6c4cada4d338be469"
+  ],
+  "hunspell/README_uk_UA.txt": [
+    362,
+    "664436fee625b4a3e712483947d1711a2f467670f4c389bcf10abca2a564e1dc"
+  ],
+  "hunspell/classes_uk.bin": [
+    336740,
+    "e5812bb9e939aae8d85d90f4acaa285624f8f2bbdf7e8dba335af62e9fd8aa19"
+  ],
+  "hunspell/conjugation_uk.bin": [
+    302124,
+    "157e769bb101b9fe130b2f2c6ecf0950b0378039bbeded9b8cbebb11ce9f13cd"
+  ],
+  "hunspell/ukr.bin": [
+    2771196,
+    "2f3427080e94532961af451637b64b0b5452ca36356bc06e7aee5aff779064d7"
+  ],
+  "mimesis/LICENSE": [
+    1112,
+    "cdd80c8f3af16e9c39e3b9dff1e60955fd9e867462aea7ebad3be5f3fd5bc16f"
+  ],
+  "mimesis/patronymics.json": [
+    31581,
+    "a5b4f5f527d9d1fc2fdd85ced5d06228b31f21f487fd23cb81690184a887d9ab"
+  ],
+  "mimesis/spellings.json": [
+    778267,
+    "9a33a637a053a9f404815631e4a59ad2273b36c1d87364fe93ef24b0138567f7"
+  ],
+  "nen/LICENSE": [
+    1719,
+    "21a0f9b22b65dc3e280367b142cc719f3d2d02c1de550a1d00833873012ba2c6"
+  ],
+  "nen/aliases.json": [
+    320349,
+    "d47bbe3a6471a26c877ac99ff10db11ab8aac26978e13a8258dc6e451410577c"
+  ],
+  "opencorpora/READER-LICENSE": [
+    1060,
+    "2e5e7d32243cec7f102512b909db245c1c83b56823ec2b5fa1020cbe4fc7c3f0"
+  ],
+  "opencorpora/conjugation_ru.bin": [
+    665588,
+    "fb16d592d427e9dd47774cd004160bfa7973d2b8f77d99c78f4de1a11c0dc354"
+  ],
+  "opencorpora/rus.bin": [
+    2122836,
+    "20a63ae10e6de8a789887fd950c8706092ebd8e3012db7a22aa8bcb949403b1c"
+  ],
+  "sources.json": [
+    11702,
+    "b6c68c31dd8466ae14349adb11c1e65b5942cd6107845e714e80cb138247a345"
+  ],
+  "stopwords/CREDITS.md": [
+    2458,
+    "2d742e5b9a4b4d6ce3b4a74065aac2a17a7d9446163df13baf615d40919f8257"
+  ],
+  "stopwords/LICENSE": [
+    1076,
+    "7f2982f30e863a3c9826dcc51e1ad895d2a78b1f55d4398d0f5eb9b5c0631f13"
+  ],
+  "stopwords/sets.json": [
+    17637,
+    "2fb6d1c3fa3ee895b4a5cc22466f8d0cc0d38a8368ef676824f2bcf5b13a2ed8"
+  ],
+  "tables.json": [
+    2285,
+    "4f71b236e6dcaa00b6c3485df277762b1ed9ad06df7cf5c0497fbd11bfeb1754"
+  ],
+  "unimorph/eng.txt": [
+    9866423,
+    "77abf64e7a4e1e5503d8313213924afea65e63bd619452e34391e593fd1d4f15"
+  ],
+  "unimorph/rus.txt": [
+    13700518,
+    "c418b6c5223f1020b497870f4e309c59c72dd6ec9de0414482e81063d84f6761"
+  ],
+  "unimorph/ukr.txt": [
+    499689,
+    "35549b9635833d1897663140c9cd0bcb584dac8aaf7905b8a419eafe83d75e92"
+  ],
+  "wordnet/LICENSE": [
+    1625,
+    "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f"
+  ],
+  "wordnet/categories.json": [
+    519056,
+    "a5b09f62e011d6d3159d87eaf3425ec65f882a31298da25632899c02378ea5dd"
+  ],
+  "wordnet/classes_en.bin": [
+    45676,
+    "969929d862d5a0eab4dae582003d794d20784b4b977bd3279578a45070812f64"
+  ],
+  "wordnet/eng.bin": [
+    674992,
+    "eb97259782b92de7fdefea8fc6375c78938795299d05435ac0e273365164750d"
+  ]
+}

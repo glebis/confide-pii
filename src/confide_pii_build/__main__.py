@@ -6,10 +6,12 @@ import sys
 from pathlib import Path
 
 from .build import build
+from .notice import WARNING
 from .sources import LOCK, fetch, verify
 
 
 def main(argv=None):
+    print(WARNING, file=sys.stderr)
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("fetch", help="Download verified inputs only").add_argument(
@@ -30,7 +32,7 @@ def main(argv=None):
             for row in LOCK["blocked"]:
                 print(row["name"], "—", row["reason"], file=sys.stderr)
             print(
-                "Release blocked. Complete the source audit, separate remaining inline data and rerun parity. No scanner is produced.",
+                "Release blocked. The exact legacy product remains withheld. This private preview uses a distinct data recipe.",
                 file=sys.stderr,
             )
             return 2
@@ -39,7 +41,7 @@ def main(argv=None):
         elif args.command == "tables":
             build(args.cache.resolve(), args.out.absolute())
             print(
-                "Verified partial tables only. Run release-check for unresolved sources."
+                "Verified wide preview data. Keep the original cache and output private."
             )
         elif args.command == "check-scanner":
             verify(args.file, LOCK["frozen_scanner"])

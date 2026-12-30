@@ -12,3 +12,7 @@ The MIT license applies to original build code. No dictionary is included in the
 * **census** uses the U.S. Census Bureau's [Frequently Occurring First Names and Last Names in the 2020 Census](https://www.census.gov/topics/population/genealogy/data/2020_names.html), first names by sex and last names by race and Hispanic origin. Only spelling lists and membership of rank-selected subsets are retained. No counts, individual records, demographic fields or rank values are retained. No endorsement is implied.
 
 These three directories support local preparation. They do not establish approval for bundled distribution. The Census and Mimesis subsets are inputs to later combinations, not replacements for the historical combined tables.
+
+## Private wide preview
+
+The Mimesis projection includes additional candidate spellings produced from the Russian and Ukrainian male given-name fields with original suffix rules. Some are invalid or missing. See patronymics.py for the complete transformation. The runtime joins the separate spelling inputs in memory, computes direct aliases and index keys, and discards those indexes when the process exits. No genealogy CSV or Faker provider is used. Keep separate sources and licenses. No permission to redistribute generated data is claimed.

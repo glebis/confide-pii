@@ -4,7 +4,7 @@
 
 ## Build and verification
 
-Wheel SHA-256 `e31017bca2a000f653f4b3867363bdec4cc6314de357c0ee05f88cb5ed38f4d1`
+Wheel SHA-256 `75d39d117b5acc22bcead19c1d3f3d476b30243027a517ae135e42b8c665bd39`
 
 See the [source build](../README.md#build-from-source) for pinned build tools and timestamp. The wheel contains the MIT scanner and builder, notices and manifests. Source files, package metadata and license are checked using [the wheel inspection script](../tests/inspect_wheel.py).
 

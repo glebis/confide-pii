@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <title>CONFIDE</title>
+  <rect width="48" height="48" rx="12" fill="#113c43"/>
+  <path d="M13 11h22a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H23l-8 6v-6h-2a4 4 0 0 1-4-4V15a4 4 0 0 1 4-4Z" fill="#edf8f4"/>
+  <path d="M15 18h10m4 0h4M15 26h3" fill="none" stroke="#113c43" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="21" y="23" width="13" height="6" rx="1.5" fill="#08776d"/>
+</svg>

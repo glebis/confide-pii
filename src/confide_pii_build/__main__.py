@@ -25,14 +25,14 @@ def main(argv=None):
     sub.add_parser(
         "check-scanner", help="Verify a local frozen file without importing it"
     ).add_argument("file", type=Path)
-    sub.add_parser("release-check", help="Report unresolved sources and exit nonzero")
+    sub.add_parser("release-check", help="Report legacy v5.9 holds only and exit nonzero")
     args = parser.parse_args(argv)
     try:
         if args.command == "release-check":
             for row in LOCK["blocked"]:
                 print(row["name"], "—", row["reason"], file=sys.stderr)
             print(
-                "Release blocked. The exact legacy product remains withheld. This private preview uses a distinct data recipe.",
+                "Legacy v5.9 only — Release blocked. This experimental preview excludes both sources.",
                 file=sys.stderr,
             )
             return 2

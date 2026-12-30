@@ -1,4 +1,4 @@
-> Historical exact-version publication gate. The distinct private preview has [separate review results](acceptance.md).
+> Historical exact-version publication gate. The experimental wide preview has [separate review results](acceptance.md).
 
 # Distribution decision
 

@@ -1,0 +1,4 @@
+include LICENSE README.md CHANGELOG.md SECURITY.md CONTRIBUTING.md CODE_OF_CONDUCT.md THIRD_PARTY_NOTICES.md
+include docs/mark.svg docs/acceptance.md docs/preview.md docs/build.md docs/benchmarks.md docs/lineage.md docs/release.md docs/source-decisions.md docs/0.2.0a1.md
+include tests/inspect_wheel.py tests/test_builder.py tests/test_inputs.py tests/test_preview.py
+include tools/audit_sources.py

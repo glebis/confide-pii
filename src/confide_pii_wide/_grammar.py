@@ -1,4 +1,4 @@
-"""MIT grammar for local wide review. Loaded by the private preview package only."""
+"""MIT grammar for local wide review. Loaded by the experimental wide preview."""
 
 
 from bisect import bisect_right
@@ -69839,7 +69839,7 @@ def _cx_wide_forms(word):
     return morphology(folded) if folded != word else direct
 
 
-# v5.10-dev2 private evaluation. Context-only repair, no lexical additions.
+# Context-only repair for paired roles, no lexical additions.
 _ROLE_PAIR = re.compile(
     r"(?m)^[ \t]{0,8}(?P<aux>can|could|will|would|shall|should|may|might|must)"
     r"[ \t]{1,4}(?P<actor>[a-z]{3,24})[ \t]{1,4}(?P<verb>[a-z]{2,24})\b"

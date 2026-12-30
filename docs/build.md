@@ -1,4 +1,4 @@
-> Historical builder notes. For the private wide preview see [the preview guide](preview.md) and [acceptance](acceptance.md).
+> Historical builder notes. For the experimental wide preview see [the preview guide](preview.md) and [acceptance](acceptance.md).
 
 # Local build and integrity checks
 

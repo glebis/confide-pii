@@ -28,3 +28,6 @@ __pycache__/
 !/src/confide_pii_build/preview.json
 !/src/confide_pii_wide/*.py
 !/tools/package_preview.py
+
+!/docs/mark.svg
+!/MANIFEST.in

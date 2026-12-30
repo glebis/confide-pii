@@ -5,15 +5,17 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "confide-pii-wide"
 version = "0.2.0a1"
-description = "Private offline wide-only review draft for CONFIDE PII"
+description = "Offline draft masking for English, Russian and Ukrainian transcripts. Experimental wide mode for human review."
 readme = "README.md"
 authors = [{name = "Gleb Kalinin", email = "glebis@gmail.com"}]
 license = {file = "LICENSE"}
-classifiers = ["License :: OSI Approved :: MIT License", "Private :: Do Not Upload"]
+classifiers = ["License :: OSI Approved :: MIT License", "Development Status :: 3 - Alpha", "Programming Language :: Python :: 3"]
 requires-python = ">=3.9"
 dependencies = []
 
 [project.urls]
+Issues = "https://github.com/glebis/confide-pii/issues"
+Changelog = "https://github.com/glebis/confide-pii/blob/main/CHANGELOG.md"
 Repository = "https://github.com/glebis/confide-pii"
 
 [project.scripts]

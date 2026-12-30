@@ -13,6 +13,6 @@ The MIT license applies to original build code. No dictionary is included in the
 
 These three directories support local preparation. They do not establish approval for bundled distribution. The Census and Mimesis subsets are inputs to later combinations, not replacements for the historical combined tables.
 
-## Private wide preview
+## Experimental wide preview
 
 The Mimesis projection includes additional candidate spellings produced from the Russian and Ukrainian male given-name fields with original suffix rules. Some are invalid or missing. See patronymics.py for the complete transformation. The runtime joins the separate spelling inputs in memory, computes direct aliases and index keys, and discards those indexes when the process exits. No genealogy CSV or Faker provider is used. Keep separate sources and licenses. No permission to redistribute generated data is claimed.

@@ -91,13 +91,13 @@ grep '  confide_pii_wide-0\.2\.0a1-py3-none-any\.whl$' SHA256SUMS | shasum -a 25
 
 ### Build from source
 
-Use the extracted source ZIP or clone the [repository](https://github.com/glebis/confide-pii) at tag `v0.2.0a1` with `git clone --branch v0.2.0a1 --single-branch https://github.com/glebis/confide-pii.git source`. Start at the source root. Use CPython 3.10 to reproduce the wheel. This step installs build tools from a package index.
+Use the extracted source ZIP or clone the [repository](https://github.com/glebis/confide-pii) at tag `v0.2.0a1` with `git clone --branch v0.2.0a1 --single-branch https://github.com/glebis/confide-pii.git source`. Start at the source root. Use CPython 3.10 and a fresh source tree with standard 0644 file permissions to reproduce the wheel. This step installs build tools from a package index.
 
 ```sh
 set -eu
 python3.10 -m venv .build
 .build/bin/python -m pip install build==1.1.1 setuptools==68.2.2 wheel==0.45.1
-SOURCE_DATE_EPOCH=1750000000 .build/bin/python -m build --wheel --no-isolation
+(umask 022 && SOURCE_DATE_EPOCH=1750000000 .build/bin/python -m build --wheel --no-isolation)
 wheel=dist/confide_pii_wide-0.2.0a1-py3-none-any.whl
 .build/bin/python tests/inspect_wheel.py "$wheel"
 .build/bin/python - "$wheel" <<'PYTHON'

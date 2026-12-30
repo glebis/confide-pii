@@ -39,23 +39,35 @@ These tests reuse templates and measure synthetic names only. They cannot tell y
 Copy this prompt into Codex, Claude Code or another coding agent. Supply the private review ZIP or use an account with access to [the private preview branch](https://github.com/glebis/confide-pii/tree/preview/wide-0.2.0a1). There is no public PyPI release.
 
 ```text
-Install CONFIDE PII Wide 0.2.0a1 in a new private directory and fresh Python
-venv. Never overwrite files, use global pip, or use real PII. If I supplied
-the private ZIP, unpack and verify SHA256SUMS and docs/acceptance.md. Otherwise clone only
-branch preview/wide-0.2.0a1 of https://github.com/glebis/confide-pii.git
-with my existing access. Read docs/acceptance.md at the branch tip, save
-the build commit and wheel SHA-256, then check out that exact commit and
-follow “Build from source” below. Verify the wheel SHA-256 against the
-acceptance report before installing with --no-index --no-deps. Stop on
-missing access, a checksum mismatch or any error.
+Install CONFIDE PII Wide 0.2.0a1 in a new directory and fresh Python venv.
+Verify my private ZIP with SHA256SUMS or clone preview/wide-0.2.0a1 from
+https://github.com/glebis/confide-pii.git and follow “Build from source”
+using the build commit in the branch-tip docs/acceptance.md. Check the wheel
+SHA-256 against that report before installing with --no-index --no-deps.
+Stop on errors. Never overwrite files, use global pip or process real PII.
 
-Run confide-pii-build fetch ./wide-cache once to fetch pinned dictionaries.
-Then work offline. Run confide-pii-build tables ./wide-cache ./wide-data.
-Pipe only “My name is Rose.” to confide-pii-wide --data ./wide-data and
-check stdout is “My name is [PERSON].” Never use the network when scanning.
-Show the absolute install and data paths, reusable command, verified hash,
-smoke result and review limitations, including the missed nickname.
+Run confide-pii-build fetch ./wide-cache once. Then stay offline.
+Run confide-pii-build tables ./wide-cache ./wide-data.
+Pipe “My name is Rose.” to confide-pii-wide --data ./wide-data and verify
+“My name is [PERSON].” Report absolute paths, command, hash, smoke result
+and review limits including the missed nickname.
 ```
+
+### Data sources (downloaded by the builder)
+
+The builder handles the whole list. Neither you nor your agent needs to find or download individual files. `fetch` downloads and verifies the pinned inputs once. `tables` builds the local dictionaries offline.
+
+- LibreOffice Ukrainian Hunspell spelling dictionary
+- Princeton WordNet 3.0 for English
+- OpenCorpora Russian dictionary via `pymorphy3-dicts-ru`
+- UniMorph word forms for English, Russian and Ukrainian
+- НЭН «Имена» names and short forms
+- Stopwords ISO for English, Russian and Ukrainian
+- Mimesis 18.0.0 given names and surnames
+- U.S. Census Bureau 2020 first and last name lists
+- DAWG2-Python 0.9.0, a build-only reader for the Russian dictionary
+
+This preview excludes Faker and the CAAGRI-derived Nicknames collection. See the [source manifest](src/confide_pii_build/sources.json) for pinned URLs and SHA-256 hashes and the [data notices](src/confide_pii_build/NOTICES.md) for credits, licenses and transformations.
 
 ### Build from source
 

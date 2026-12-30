@@ -1,19 +1,20 @@
-# Private review acceptance · CONFIDE PII Wide 0.2.0a1
+# CONFIDE PII Wide 0.2.0a1 · Experimental preview
 
-**Usable for limited local review. No parity or public release approval.** Compare the entire draft against the unmasked original before sharing. Names and other identifiers can remain exposed. Incorrect masks can change meaning.
+**Local review only.** Compare the entire draft with the unmasked original before sharing. Names and other identifiers can remain exposed. Incorrect masks can change meaning.
 
-## Reproduce the private wheel
+## Build and verification
 
-- **Build commit** `5a5ff62279a1548677dbcb170ddc02a308aba16d`
-- **Wheel SHA-256** `af13e8e358231cf79a98309ff6dc5ec2627e41419a5cdc84b832034b190035ae`
+Wheel SHA-256 `e31017bca2a000f653f4b3867363bdec4cc6314de357c0ee05f88cb5ed38f4d1`
 
-Use these pins from the branch tip before checking out the build commit. The follow-up commit records these values in this report, which is outside the wheel.
+See the [source build](../README.md#build-from-source) for pinned build tools and timestamp. The wheel contains the MIT scanner and builder, notices and manifests. Source files, package metadata and license are checked using [the wheel inspection script](../tests/inspect_wheel.py).
 
-Two fresh checkouts produced byte-identical 26-member wheels on Python 3.10.10 with `SOURCE_DATE_EPOCH=1750000000`. Only the README metadata and wheel record changed from the previous review package. A fresh installation passed 19 offline tests, the README example and the three-language API checks with sockets blocked. Missing and damaged data were rejected.
+On macOS arm64, clean installations passed 19 offline tests each on Python 3.9.6, 3.10.10 and 3.14.2. We checked the fictional README example and the three-language API with socket access blocked in the API checks. Missing data, altered dictionary bytes and altered notices failed closed. Hosted CI has not verified this package.
 
-## Prior verification of the same runtime and builder
+The offline builder regenerated all 27 required files from the 18 pinned inputs. Only the heading of the local notice changed from the earlier review build. Its digest changed accordingly. Rebuild into a fresh directory to update the notice. The grammar changes are confined to a docstring and a comment.
 
-The following results carry over from the previous package with byte-identical code and source manifests. We did not rerun the research benchmarks for the README update.
+## Prior verification of the detection behavior
+
+We retained the earlier benchmark measurements. The packaging update did not rerun the research suites.
 
 - Two full offline conversions of the same pinned inputs produced identical 27-file data directories.
 - Clean wheel installations on macOS arm64 with Python 3.9.6, 3.10.10 and 3.14.2 passed 19 offline tests each and masked fictional English, Russian and Ukrainian names with network activity blocked in the API check. The narrow keyword and CLI switch were rejected. Missing input directories, a damaged dictionary and a damaged license failed closed. The installed CLI printed the warning on stderr.
@@ -35,6 +36,4 @@ Frozen v5.9 had identical short-suite typed boundaries. However, 103 PERSON reas
 
 The separately authored and pre-frozen stress set yielded **28/30** complete positives versus **29/30** for frozen v5.9. The preview lost both mentions of one English nickname, exposing ten additional characters. It alerted on one of 30 controls. All twelve selected patronymic cases were covered by all versions. Context and suffix rules also supplied evidence, so these cases cannot establish the independent value of the generated spellings. The author knew prior failure classes. No independent human validation is claimed.
 
-## Proposed release note
-
-Private review only · CONFIDE PII Wide 0.2.0a1 provides offline English, Russian and Ukrainian masked drafts and optional wide spans after an explicit local dictionary build. Data and reason codes differ from v5.9. Synthetic names scored 6119/6480 complete positives and 404/6480 control alerts. A separate stress test scored 28/30 versus 29/30 and missed a repeated nickname twice. It cannot detect all PII or guarantee anonymization. Review all unmasked text against the original before sharing.
+[Release notes and installation](0.2.0a1.md)

@@ -1,0 +1,207 @@
+{
+  "sources": [
+    {
+      "name": "README_uk_UA.txt",
+      "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630/uk_UA/README_uk_UA.txt",
+      "sha256": "664436fee625b4a3e712483947d1711a2f467670f4c389bcf10abca2a564e1dc",
+      "terms": "MPL-1.1",
+      "credit": "Andriy Rysin, 2007–2017, LibreOffice Ukrainian Hunspell (dict_uk)"
+    },
+    {
+      "name": "uk_UA.dic",
+      "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630/uk_UA/uk_UA.dic",
+      "sha256": "2e5a9e67be63bdb089b3459addb5d71113319d13768e277bcae20f3cc1ad5a93",
+      "terms": "MPL-1.1",
+      "credit": "Andriy Rysin, 2007–2017, LibreOffice Ukrainian Hunspell (dict_uk)"
+    },
+    {
+      "name": "uk_UA.aff",
+      "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630/uk_UA/uk_UA.aff",
+      "sha256": "2219dd15e9802adebc45722c60943b1472640260491af38dd3e43b07e75585e6",
+      "terms": "MPL-1.1",
+      "credit": "Andriy Rysin, 2007–2017, LibreOffice Ukrainian Hunspell (dict_uk)"
+    },
+    {
+      "name": "MPL-1.1.txt",
+      "url": "https://www.mozilla.org/media/MPL/1.1/index.0c5913925d40.txt",
+      "sha256": "f849fc26a7a99981611a3a370e83078deb617d12a45776d6c4cada4d338be469",
+      "terms": "MPL-1.1",
+      "credit": "Andriy Rysin, 2007–2017, LibreOffice Ukrainian Hunspell (dict_uk)"
+    },
+    {
+      "name": "wordnet.zip",
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/corpora/wordnet.zip",
+      "sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+      "terms": "WordNet-3.0",
+      "credit": "Princeton University, 2006"
+    },
+    {
+      "name": "opencorpora.whl",
+      "url": "https://files.pythonhosted.org/packages/b0/67/469e9e52d046863f5959928794d3067d455a77f580bf4a662630a43eb426/pymorphy3_dicts_ru-2.4.417150.4580142-py2.py3-none-any.whl",
+      "sha256": "718bac64c73c10c16073a199402657283d9b64c04188b694f6d3e9b0d85440f4",
+      "terms": "CC-BY-SA-3.0 (data), MIT (code)",
+      "credit": "OpenCorpora contributors via pymorphy3-dicts-ru 2.4.417150.4580142"
+    },
+    {
+      "name": "reader.whl",
+      "url": "https://files.pythonhosted.org/packages/84/3b/7fb4c1a8df59cb80f5f7ecb9646280e000f9ba2ccff8710205dc9aa4604f/dawg2_python-0.9.0-py3-none-any.whl",
+      "sha256": "4fab6fc097bd176cd783cd8421b757348ea5a460789e53b0f6bb64831380bab5",
+      "terms": "MIT",
+      "credit": "DAWG2-Python 0.9.0"
+    },
+    {
+      "name": "rus",
+      "url": "https://raw.githubusercontent.com/unimorph/rus/50dcabfd0a04bd4d187ffb0d5cdd54af94863dec/rus",
+      "sha256": "6c13f849fc12844b23f46e70a02a45a2f537e60c62c8ffd8798bdff3991dc880",
+      "terms": "CC-BY-SA-3.0",
+      "credit": "UniMorph and Wiktionary contributors"
+    },
+    {
+      "name": "ukr",
+      "url": "https://raw.githubusercontent.com/unimorph/ukr/d7d0284e926b7d4947c52aaafd1d7f8a40a2dec0/ukr",
+      "sha256": "c0ad5ba0348b829b2363a215f712b84c4d302535ebb97557d93082e4f32eab42",
+      "terms": "CC-BY-SA-3.0",
+      "credit": "UniMorph and Wiktionary contributors"
+    },
+    {
+      "name": "eng",
+      "url": "https://raw.githubusercontent.com/unimorph/eng/66e0e9e8e2dcd196da081a25a48e5c1fe3d8b49b/eng",
+      "sha256": "20a191cefdc7cad6fa74b00f49d6f658684f17b14541aae372e5a3d5a8c15c67",
+      "terms": "CC-BY-SA-3.0",
+      "credit": "UniMorph and Wiktionary contributors"
+    },
+    {
+      "name": "nen.json",
+      "url": "https://raw.githubusercontent.com/mdanina/nen-imena-dataset/38b3cad3aa123326be8bb97b0e9a3c0e5c7f54e6/data/names.json",
+      "sha256": "3f6ccc6e91c6143f0cab881dfee7efa0ac89e20002c89ec9839c70f3f869b9f3",
+      "terms": "CC-BY-4.0",
+      "credit": "ООО «НЭН», 2026"
+    },
+    {
+      "name": "nen-LICENSE",
+      "url": "https://raw.githubusercontent.com/mdanina/nen-imena-dataset/38b3cad3aa123326be8bb97b0e9a3c0e5c7f54e6/LICENSE",
+      "sha256": "21a0f9b22b65dc3e280367b142cc719f3d2d02c1de550a1d00833873012ba2c6",
+      "terms": "CC-BY-4.0",
+      "credit": "ООО «НЭН», 2026"
+    }
+  ],
+  "russian_files": {
+    "meta.json": "0c16fa06946dbda7db6df209128004f5edb36f9d8bdf48e5efff6045ec21a2fd",
+    "grammemes.json": "0c2dae69cf15c3cdd9b92c7bce2273b2f1ca0f806228a01de0fe3f24145337fb",
+    "gramtab-opencorpora-int.json": "1a72703ac84c16572deee6a92779a322b59763cbc336021433d52c33160fa05b",
+    "suffixes.json": "c827ccc32b85e42c3edab8ac235bf91fdbc392e94455ad139da06fb1babcdb74",
+    "paradigms.array": "dfc465558f1a2760bbde6fa89f0447a5c93896da429efe658fe2f0638954758b",
+    "words.dawg": "ae4381a9d6e4e636309ac1a242e480a9470a05723f6673d5fcc3fcf293aa8a9e"
+  },
+  "wordnet_license": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f",
+  "expected": {
+    "conjugation_ru": "fb16d592d427e9dd47774cd004160bfa7973d2b8f77d99c78f4de1a11c0dc354",
+    "conjugation_uk": "157e769bb101b9fe130b2f2c6ecf0950b0378039bbeded9b8cbebb11ce9f13cd",
+    "classes": "0aff440aec49ee7563c4bffdd74a919551f40fb32846f0c29b6f3d72e66037e1",
+    "eng": "eb97259782b92de7fdefea8fc6375c78938795299d05435ac0e273365164750d",
+    "rus": "20a63ae10e6de8a789887fd950c8706092ebd8e3012db7a22aa8bcb949403b1c",
+    "ukr": "2f3427080e94532961af451637b64b0b5452ca36356bc06e7aee5aff779064d7",
+    "classes_en": "969929d862d5a0eab4dae582003d794d20784b4b977bd3279578a45070812f64",
+    "classes_uk": "e5812bb9e939aae8d85d90f4acaa285624f8f2bbdf7e8dba335af62e9fd8aa19"
+  },
+  "unimorph": {
+    "rus": "c418b6c5223f1020b497870f4e309c59c72dd6ec9de0414482e81063d84f6761",
+    "ukr": "35549b9635833d1897663140c9cd0bcb584dac8aaf7905b8a419eafe83d75e92",
+    "eng": "77abf64e7a4e1e5503d8313213924afea65e63bd619452e34391e593fd1d4f15"
+  },
+  "frozen_scanner": "a9d2a503ca267227c8df2e83f4789d86a768919d9d3c3afc426ccd70f7473ffa",
+  "blocked": [
+    {
+      "name": "Stopwords ISO",
+      "url": "https://raw.githubusercontent.com/stopwords-iso/stopwords-iso/6e8e9a2d1c019ad2a885bcbe157628dea624dfb6/stopwords-iso.json",
+      "sha256": "337af4d57d5fa1fecc2ffcae532e9b9f05db51c74ff18d3dde9572185a3cdae4",
+      "terms": "MIT, Gene Diaz",
+      "reason": "Document precursor lists for the three language subsets."
+    },
+    {
+      "name": "faker 37.12.0",
+      "url": "https://files.pythonhosted.org/packages/8e/98/2c050dec90e295a524c9b65c4cb9e7c302386a296b2938710448cbd267d5/faker-37.12.0-py3-none-any.whl",
+      "sha256": "afe7ccc038da92f2fbae30d8e16d19d91e92e242f8401ce9caf44de892bab4c4",
+      "terms": "MIT package",
+      "reason": "Review each person-provider source and preserve credits."
+    },
+    {
+      "name": "mimesis 18.0.0",
+      "url": "https://files.pythonhosted.org/packages/b6/c8/0b91996ce5337bb877300d0a0e86df17ab72da573625348dcb6cd92c3c41/mimesis-18.0.0-py3-none-any.whl",
+      "sha256": "a51854a5ce63ebf2bd6a98e8841412e04cede38593be7e16d1d712848e6273df",
+      "terms": "MIT package",
+      "reason": "Review each person-provider source and preserve credits."
+    },
+    {
+      "name": "carltonnorthern/nicknames",
+      "url": "https://raw.githubusercontent.com/carltonnorthern/nicknames/ed160b3af2d17e1af8ebd570f10a10e4dade4ff4/names.csv",
+      "sha256": "e6a4e5a55ca5b47a4146dbc118f26c71c63053d4b79ca9659de8e74efb65847e",
+      "terms": "Apache-2.0",
+      "reason": "Review the genealogy source and retain modification notices."
+    },
+    {
+      "name": "Names2020_FirstNames_Sex.xlsx",
+      "url": "https://www2.census.gov/topics/genealogy/2020surnames/Names2020_FirstNames_Sex.xlsx",
+      "sha256": "b763374b9b0ea4a9496f8563721312e8572e5a45136d34244db9ffba666c3326",
+      "terms": "US Census Bureau, 2020 Census",
+      "reason": "Check workbook credits and terms before extracting only spellings."
+    },
+    {
+      "name": "Names2020_LastNames_RaceHispanic.xlsx",
+      "url": "https://www2.census.gov/topics/genealogy/2020surnames/Names2020_LastNames_RaceHispanic.xlsx",
+      "sha256": "2e773c7edd934bb340b09be46e5d991b74a65cd63f547c94f80b6e233db462b3",
+      "terms": "US Census Bureau, 2020 Census",
+      "reason": "Check workbook credits and terms before extracting only spellings."
+    }
+  ],
+  "blocked_output_sha256": {
+    "LX_LOCALES": "4de1cbab2c6ddfa543eba1d06bcaedd34259a2f25cd4d22d61d33f3fe43f1fc0",
+    "LX_CENSUS": "4d5c4d1749b379ff84a2beded7b966c7d09e57e1f5b6ed1afc195672d33fbb4b"
+  },
+  "nen_output": "d47bbe3a6471a26c877ac99ff10db11ab8aac26978e13a8258dc6e451410577c",
+  "index": {
+    "rus": {
+      "group": "opencorpora",
+      "head": 530678,
+      "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёєіїґ",
+      "forms": 3017315
+    },
+    "conjugation_ru": {
+      "group": "opencorpora",
+      "head": 166367,
+      "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяєіїґ",
+      "forms": 722067
+    },
+    "eng": {
+      "group": "wordnet",
+      "head": 168721,
+      "alphabet": "abcdefghijklmnopqrstuvwxyz",
+      "forms": 67648
+    },
+    "classes_en": {
+      "group": "wordnet",
+      "head": 11392,
+      "alphabet": "abcdefghijklmnopqrstuvwxyz",
+      "forms": 2808
+    },
+    "ukr": {
+      "group": "hunspell",
+      "head": 692766,
+      "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяёєіїґ",
+      "forms": 3391725
+    },
+    "conjugation_uk": {
+      "group": "hunspell",
+      "head": 75499,
+      "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяєіїґ",
+      "forms": 981348
+    },
+    "classes_uk": {
+      "group": "hunspell",
+      "head": 84152,
+      "alphabet": "абвгдежзийклмнопрстуфхцчшщъыьэюяєіїґ",
+      "forms": 218596
+    }
+  },
+  "wordnet_groups": "a5b09f62e011d6d3159d87eaf3425ec65f882a31298da25632899c02378ea5dd"
+}

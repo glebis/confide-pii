@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "confide-pii-build"
+version = "0.1.0.dev1"
+description = "Local dictionary builder for CONFIDE PII"
+readme = "README.md"
+authors = [{name = "Gleb Kalinin", email = "glebis@gmail.com"}]
+license = {file = "LICENSE"}
+classifiers = ["License :: OSI Approved :: MIT License", "Private :: Do Not Upload"]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/glebis/confide-pii"
+
+[project.scripts]
+confide-pii-build = "confide_pii_build.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["confide_pii_build"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+confide_pii_build = ["sources.json", "NOTICES.md"]

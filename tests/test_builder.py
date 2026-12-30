@@ -30,7 +30,11 @@ class Builder(unittest.TestCase):
     def test_sources(self):
         lock = sources.LOCK
         urls = {r["url"] for r in lock["sources"]}
-        self.assertEqual(len(urls), 12)
+        self.assertEqual(len(urls), 18)
+        self.assertEqual(
+            {r["name"] for r in lock["blocked"]},
+            {"faker 37.12.0", "carltonnorthern/nicknames"},
+        )
         for row in lock["sources"] + lock["blocked"]:
             self.assertRegex(row["sha256"], "^[a-f0-9]{64}$")
             self.assertTrue(row["terms"])

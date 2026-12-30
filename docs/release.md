@@ -1,6 +1,6 @@
 # Distribution decision
 
-**Hold publication.** A local build reduces the material distributed by the code repository. Downloading a source does not confer rights over an adaptation.
+**Hold publication.** The [six-source decision matrix](source-decisions.md) records four local recipes, two outstanding source decisions and the separately versioned fallback proposal. A local build reduces the material distributed by the code repository. Downloading a source does not confer rights over an adaptation.
 
 1. Keep the MIT runtime and all data physically separate. Trace inline sets, aliases, supplemental spellings, stopwords and WordNet semantic groups as well as binary tables. Do not copy the monolithic scanner into a clean history. Require an independent provenance decision for each remaining source in [the register](../THIRD_PARTY_NOTICES.md).
 2. Use the split class reader. The historical joint table combines English WordNet entries with Ukrainian Hunspell declensions. [MPL 1.1 §§1.9, 1.11, 3.1–3.7](https://www.mozilla.org/en-US/MPL/1.1/) cover modifications, files containing covered material, preferred source and larger works. A new file containing covered material may itself be a modification. A larger work can include other code if obligations for covered material are satisfied. Avoid relying on mere comments to establish separation. Confirm scope with the rights holder or counsel.

@@ -12,6 +12,7 @@ from .morphology import normalized
 from .wordnet import categories
 from .names import extract
 from .sources import LOCK, verify
+from .inputs import INPUT_GROUPS, write_inputs
 
 GROUPS = {
     "opencorpora": ("rus", "conjugation_ru"),
@@ -27,6 +28,7 @@ def prepare(cache, stage):
         name = row["name"]
         shutil.copyfile(verify(cache / name, row["sha256"]), raw / name)
         verify(raw / name, row["sha256"])
+    write_inputs(raw, stage, LOCK["local_outputs"])
     for name in [*GROUPS, "unimorph", "nen"]:
         (stage / name).mkdir()
     shutil.copyfile(raw / "nen-LICENSE", stage / "nen/LICENSE")
@@ -101,7 +103,7 @@ def build(cache, dest):
         manifest = generate(stage)
         final = stage / "verified"
         final.mkdir(mode=0o700)
-        for folder in [*GROUPS, "unimorph", "nen"]:
+        for folder in [*INPUT_GROUPS, *GROUPS, "unimorph", "nen"]:
             (stage / folder).rename(final / folder)
         (final / "tables.json").write_text(
             json.dumps(manifest, sort_keys=True, indent=2) + "\n", encoding="utf-8"

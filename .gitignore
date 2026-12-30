@@ -24,3 +24,4 @@ dist/
 __pycache__/
 !/src/confide_pii_build/NOTICES.md
 !/tests/inspect_wheel.py
+!/tools/audit_sources.py

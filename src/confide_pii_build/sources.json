@@ -83,6 +83,52 @@
       "sha256": "21a0f9b22b65dc3e280367b142cc719f3d2d02c1de550a1d00833873012ba2c6",
       "terms": "CC-BY-4.0",
       "credit": "ООО «НЭН», 2026"
+    },
+    {
+      "name": "stopwords-iso.json",
+      "url": "https://raw.githubusercontent.com/stopwords-iso/stopwords-iso/6e8e9a2d1c019ad2a885bcbe157628dea624dfb6/stopwords-iso.json",
+      "sha256": "337af4d57d5fa1fecc2ffcae532e9b9f05db51c74ff18d3dde9572185a3cdae4",
+      "terms": "MIT, Gene Diaz",
+      "scope": "Local derivation only. No third-party data in repository, wheel or CI.",
+      "credit": "Gene Diaz, 2020 and upstream sources in CREDITS.md"
+    },
+    {
+      "name": "mimesis.whl",
+      "url": "https://files.pythonhosted.org/packages/b6/c8/0b91996ce5337bb877300d0a0e86df17ab72da573625348dcb6cd92c3c41/mimesis-18.0.0-py3-none-any.whl",
+      "sha256": "a51854a5ce63ebf2bd6a98e8841412e04cede38593be7e16d1d712848e6273df",
+      "terms": "MIT package",
+      "scope": "Local derivation only. No third-party data in repository, wheel or CI.",
+      "credit": "Isaak Uchakaev (Likid Geimfari), 2016–Present"
+    },
+    {
+      "name": "Names2020_FirstNames_Sex.xlsx",
+      "url": "https://www2.census.gov/topics/genealogy/2020surnames/Names2020_FirstNames_Sex.xlsx",
+      "sha256": "b763374b9b0ea4a9496f8563721312e8572e5a45136d34244db9ffba666c3326",
+      "terms": "US federal statistical output, 17 USC 105(a). No worldwide license asserted.",
+      "scope": "Local derivation only. No third-party data in repository, wheel or CI.",
+      "credit": "U.S. Census Bureau, 2020 Census, Frequently Occurring First Names and Last Names"
+    },
+    {
+      "name": "Names2020_LastNames_RaceHispanic.xlsx",
+      "url": "https://www2.census.gov/topics/genealogy/2020surnames/Names2020_LastNames_RaceHispanic.xlsx",
+      "sha256": "2e773c7edd934bb340b09be46e5d991b74a65cd63f547c94f80b6e233db462b3",
+      "terms": "US federal statistical output, 17 USC 105(a). No worldwide license asserted.",
+      "scope": "Local derivation only. No third-party data in repository, wheel or CI.",
+      "credit": "U.S. Census Bureau, 2020 Census, Frequently Occurring First Names and Last Names"
+    },
+    {
+      "name": "stopwords-LICENSE",
+      "url": "https://raw.githubusercontent.com/stopwords-iso/stopwords-iso/6e8e9a2d1c019ad2a885bcbe157628dea624dfb6/LICENSE",
+      "sha256": "7f2982f30e863a3c9826dcc51e1ad895d2a78b1f55d4398d0f5eb9b5c0631f13",
+      "terms": "MIT, Gene Diaz",
+      "credit": "Gene Diaz, 2020 and upstream sources in CREDITS.md"
+    },
+    {
+      "name": "stopwords-CREDITS.md",
+      "url": "https://raw.githubusercontent.com/stopwords-iso/stopwords-iso/6e8e9a2d1c019ad2a885bcbe157628dea624dfb6/CREDITS.md",
+      "sha256": "2d742e5b9a4b4d6ce3b4a74065aac2a17a7d9446163df13baf615d40919f8257",
+      "terms": "MIT, Gene Diaz",
+      "credit": "Gene Diaz, 2020 and upstream sources in CREDITS.md"
     }
   ],
   "russian_files": {
@@ -112,46 +158,18 @@
   "frozen_scanner": "a9d2a503ca267227c8df2e83f4789d86a768919d9d3c3afc426ccd70f7473ffa",
   "blocked": [
     {
-      "name": "Stopwords ISO",
-      "url": "https://raw.githubusercontent.com/stopwords-iso/stopwords-iso/6e8e9a2d1c019ad2a885bcbe157628dea624dfb6/stopwords-iso.json",
-      "sha256": "337af4d57d5fa1fecc2ffcae532e9b9f05db51c74ff18d3dde9572185a3cdae4",
-      "terms": "MIT, Gene Diaz",
-      "reason": "Document precursor lists for the three language subsets."
-    },
-    {
       "name": "faker 37.12.0",
       "url": "https://files.pythonhosted.org/packages/8e/98/2c050dec90e295a524c9b65c4cb9e7c302386a296b2938710448cbd267d5/faker-37.12.0-py3-none-any.whl",
       "sha256": "afe7ccc038da92f2fbae30d8e16d19d91e92e242f8401ce9caf44de892bab4c4",
       "terms": "MIT package",
-      "reason": "Review each person-provider source and preserve credits."
-    },
-    {
-      "name": "mimesis 18.0.0",
-      "url": "https://files.pythonhosted.org/packages/b6/c8/0b91996ce5337bb877300d0a0e86df17ab72da573625348dcb6cd92c3c41/mimesis-18.0.0-py3-none-any.whl",
-      "sha256": "a51854a5ce63ebf2bd6a98e8841412e04cede38593be7e16d1d712848e6273df",
-      "terms": "MIT package",
-      "reason": "Review each person-provider source and preserve credits."
+      "reason": "Resolve the upstream terms for the exact provider mix, especially Behind the Name and de_LU. See docs/source-decisions.md."
     },
     {
       "name": "carltonnorthern/nicknames",
       "url": "https://raw.githubusercontent.com/carltonnorthern/nicknames/ed160b3af2d17e1af8ebd570f10a10e4dade4ff4/names.csv",
       "sha256": "e6a4e5a55ca5b47a4146dbc118f26c71c63053d4b79ca9659de8e74efb65847e",
       "terms": "Apache-2.0",
-      "reason": "Review the genealogy source and retain modification notices."
-    },
-    {
-      "name": "Names2020_FirstNames_Sex.xlsx",
-      "url": "https://www2.census.gov/topics/genealogy/2020surnames/Names2020_FirstNames_Sex.xlsx",
-      "sha256": "b763374b9b0ea4a9496f8563721312e8572e5a45136d34244db9ffba666c3326",
-      "terms": "US Census Bureau, 2020 Census",
-      "reason": "Check workbook credits and terms before extracting only spellings."
-    },
-    {
-      "name": "Names2020_LastNames_RaceHispanic.xlsx",
-      "url": "https://www2.census.gov/topics/genealogy/2020surnames/Names2020_LastNames_RaceHispanic.xlsx",
-      "sha256": "2e773c7edd934bb340b09be46e5d991b74a65cd63f547c94f80b6e233db462b3",
-      "terms": "US Census Bureau, 2020 Census",
-      "reason": "Check workbook credits and terms before extracting only spellings."
+      "reason": "Resolve CAAGRI compilation reuse for the mined list or approve a separately versioned replacement."
     }
   ],
   "blocked_output_sha256": {
@@ -203,5 +221,13 @@
       "forms": 218596
     }
   },
-  "wordnet_groups": "a5b09f62e011d6d3159d87eaf3425ec65f882a31298da25632899c02378ea5dd"
+  "wordnet_groups": "a5b09f62e011d6d3159d87eaf3425ec65f882a31298da25632899c02378ea5dd",
+  "local_outputs": {
+    "stopwords/sets.json": "2fb6d1c3fa3ee895b4a5cc22466f8d0cc0d38a8368ef676824f2bcf5b13a2ed8",
+    "stopwords/LICENSE": "7f2982f30e863a3c9826dcc51e1ad895d2a78b1f55d4398d0f5eb9b5c0631f13",
+    "stopwords/CREDITS.md": "2d742e5b9a4b4d6ce3b4a74065aac2a17a7d9446163df13baf615d40919f8257",
+    "mimesis/spellings.json": "9a33a637a053a9f404815631e4a59ad2273b36c1d87364fe93ef24b0138567f7",
+    "mimesis/LICENSE": "cdd80c8f3af16e9c39e3b9dff1e60955fd9e867462aea7ebad3be5f3fd5bc16f",
+    "census/spellings.json": "ac0f9a2120ecce2526eb45d68dd2e94b45778d664c90d60b1d30b87bea42c4be"
+  }
 }

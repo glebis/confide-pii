@@ -4,7 +4,7 @@
 
 A local dictionary builder for the standalone English, Russian and Ukrainian CONFIDE scanner. The planned scanner finds sensitive spans in text and can propose a masked draft for human review.
 
-**This checkout builds selected dictionaries only.** It does not install the detector. The original v5.9 scanner embeds multiple data sources in one file. Several inputs still need a redistribution decision. The [release checklist](docs/release.md) identifies what is missing. No scanner, models, prebuilt lexicons or private examples are bundled.
+**This checkout builds selected dictionaries only.** It does not install the detector. The original v5.9 scanner embeds multiple data sources in one file. The [source review](docs/source-decisions.md) explains why the builder excludes Faker and the nickname CSV. The [release checklist](docs/release.md) identifies what is missing. No scanner, models, prebuilt lexicons or private examples are bundled.
 
 ## Build local dictionaries
 
@@ -19,7 +19,7 @@ confide-pii-build fetch "$work/cache"
 confide-pii-build tables "$work/cache" "$work/tables"
 ```
 
-Use a new output directory for each build. The offline step checks every input before conversion. It writes separate English, Russian, Ukrainian, UniMorph and НЭН data, notices and checksums. Keep the original cache for source access. Never commit generated files or upload them to CI. See [how reproducibility is checked](docs/build.md).
+Use a new output directory for each build. The offline step checks every input before conversion. It writes separate English, Russian, Ukrainian, UniMorph, НЭН, Stopwords ISO, Mimesis and Census data, notices and checksums. Keep the original cache for source access. Never commit generated files or upload them to CI. See [how reproducibility is checked](docs/build.md).
 
 ```sh
 confide-pii-build release-check

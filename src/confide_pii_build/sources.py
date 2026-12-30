@@ -9,7 +9,12 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 LOCK = json.loads(Path(__file__).with_name("sources.json").read_text(encoding="utf-8"))
-HOSTS = {"raw.githubusercontent.com", "www.mozilla.org", "files.pythonhosted.org"}
+HOSTS = {
+    "raw.githubusercontent.com",
+    "www.mozilla.org",
+    "files.pythonhosted.org",
+    "www2.census.gov",
+}
 MAX_BYTES = 64 * 1024 * 1024
 
 

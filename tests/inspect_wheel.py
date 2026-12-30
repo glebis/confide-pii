@@ -11,6 +11,7 @@ files = {
     "build.py",
     "morphology.py",
     "names.py",
+    "inputs.py",
     "wordnet.py",
     "sources.py",
     "tables.py",

@@ -31,3 +31,10 @@ __pycache__/
 
 !/docs/mark.svg
 !/MANIFEST.in
+!/evals/evaluate.py
+!/evals/test_metrics.py
+!/evals/frames.json
+!/evals/expected.json
+!/evals/stress.txt
+!/evals/README.md
+!/evals/SHA256SUMS

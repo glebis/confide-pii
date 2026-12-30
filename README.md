@@ -6,6 +6,8 @@
 
 [CONFIDE Desktop](https://confide-app.salient.community/) · [CONFIDE-Bench](https://confide.salient.community/) · [Toolkit](https://confide.salient.community/toolkit)
 
+By [Gleb Kalinin](https://glebkalinin.com/) · [Work with me](https://glebkalinin.com/#consulting) · [Buy me a coffee](https://ko-fi.com/kalinin)
+
 [Results](#what-the-tests-show) · [Reproduce](evals/README.md) · [Install with an agent](#install-with-an-agent) · [Manual setup](#manual-setup) · [Report a problem](#help-and-feedback)
 
 **Fictional input**
@@ -152,4 +154,4 @@ This preview uses independently generated patronymic candidates and a contextual
 
 ## More from CONFIDE
 
-[CONFIDE Desktop](https://confide-app.salient.community/) · [CONFIDE-Bench](https://confide.salient.community/) · [Toolkit](https://confide.salient.community/toolkit)
+[CONFIDE on GitHub](https://github.com/glebis/confide) · [CONFIDE Desktop](https://confide-app.salient.community/) · [CONFIDE-Bench](https://confide.salient.community/) · [Toolkit](https://confide.salient.community/toolkit)

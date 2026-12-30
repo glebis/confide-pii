@@ -4,8 +4,8 @@
 
 ## Reproduce the private wheel
 
-- **Build commit** `abc361e2c008c353d3a461763b00b2101269510d`
-- **Wheel SHA-256** `8a731bd872629aef2e1b74cd44e2df7200b913b41548fb5bca3471deb4d1176e`
+- **Build commit** `5a5ff62279a1548677dbcb170ddc02a308aba16d`
+- **Wheel SHA-256** `af13e8e358231cf79a98309ff6dc5ec2627e41419a5cdc84b832034b190035ae`
 
 Use these pins from the branch tip before checking out the build commit. The follow-up commit records these values in this report, which is outside the wheel.
 

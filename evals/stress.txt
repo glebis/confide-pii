@@ -1,0 +1,60 @@
+en|nick|At home we call her [Nell]. / Could [Nell] take the late shift?
+en|nick|[Zuzu] borrowed my apron, and [Zuzu] returned it pressed.
+en|nick|will [kip] bring the paint / ask [kip] after lunch
+en|nick|A neighbour goes by [Bex]. / The spare key belongs to [Bex].
+en|nick|I say [Monty] when I mean [Montgomery]. / Please let [Monty] in.
+en|nick|Can [Tigs] see us now? / Ring [Tigs] if the door is locked.
+en|nick|[Dot] designed the mural. / A dot is missing. / I should tell [Dot].
+en|nick|They call my brother [Gus]. / I left [Gus] a message.
+en|nick|might [midge] arrive tomorrow / i can meet [midge] downstairs
+en|nick|Dear [Pru], thanks for helping. / Has anyone heard from [Pru]?
+en|clean|Can paint dry overnight? / Test paint before opening.
+en|clean|Will rain spoil the finish? / Check rain levels tomorrow.
+en|clean|Draw a dot at each corner. / Erase the last dot.
+en|clean|Should ice cover the path, use salt. / Clear ice before departure.
+en|clean|Can light pass through this? / Measure light after lunch.
+en|clean|I call it a kip. / A short kip works wonders.
+en|clean|May help be available soon. / Ask for help if needed.
+en|clean|Please ring twice. / The bell will ring again.
+en|clean|Could text fit on the card? / Send text in plain format.
+en|clean|Cold calls are expensive. / Avoid cold calls.
+ru|pat|В журнале расписалась [Алла Ильинична].
+ru|pat|Я отдал папку [Вадиму Никитичу] вчера.
+ru|pat|[Инна Кузьминична], проходите первой.
+ru|pat|Мы говорили с [Леонидом Фомичом].
+ru|pat|К обеду ждём [Валерию Саввичну].
+ru|pat|прошу соединить с [полиной львовной]
+ru|repeat|[Санёк] забрал ключи. / Я позвоню [Саньку].
+ru|repeat|Дома её зовут [Тося]. / [Тося] всё записала.
+ru|repeat|может [гоша] заехать / позови [гошу] к окну
+ru|repeat|Нас встретила [Люся], и [Люся] довезла нас до дома.
+ru|clean|В журнале записано только время приёма.
+ru|clean|Я отдал папку дежурному врачу вчера.
+ru|clean|Старая мельница стоит у дороги.
+ru|clean|Мы говорили с заведующим отделением.
+ru|clean|К обеду ждём свежую выпечку.
+ru|clean|прошу соединить с регистратурой
+ru|clean|Ключи у двери. / Я проверю ключи.
+ru|clean|Дома есть печь. / Печь уже остыла.
+ru|clean|может дождь закончиться / переждём дождь у окна
+ru|clean|Врач выслушал меня, и врач предложил отдых.
+uk|pat|[Орися Іллівна] підписала заяву.
+uk|pat|Документи для [Богдана Миколайовича] вже на столі.
+uk|pat|Я говорила з [Галиною Кузьмівною] вранці.
+uk|pat|Зачекаймо на [Марка Лукича] біля брами.
+uk|pat|Зверніться до [Лесі Хомівни] після перерви.
+uk|pat|запросіть [ярему ігоровича] до зали
+uk|repeat|[Олесь] привіз книжки. / Я подякую [Олесю].
+uk|repeat|Її називають [Соля]. / [Соля] чекає надворі.
+uk|repeat|чи може [михась] під'їхати / попроси [михася] подзвонити
+uk|repeat|Скажіть [Лялі], що [Ляля] виграла квиток.
+uk|clean|Заяву підписала старша медсестра.
+uk|clean|Документи для нового відділу вже на столі.
+uk|clean|Я говорила з черговою лікаркою вранці.
+uk|clean|Зачекаймо на автобус біля брами.
+uk|clean|Зверніться до приймальні після перерви.
+uk|clean|запросіть усю групу до зали
+uk|clean|Книжки на лавці. / Я заберу книжки.
+uk|clean|Це називають тишею. / Тиша надворі.
+uk|clean|чи може вітер вщухнути / перечекай вітер тут
+uk|clean|Скажіть мені, чи вистачить мені часу.

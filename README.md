@@ -4,7 +4,7 @@
 
 **Find likely personal information in a transcript and make a masked draft for human review.** CONFIDE runs locally on English, Russian and Ukrainian text. It can also show the character ranges and rules behind each proposed mask.
 
-[Results](#what-the-tests-show) · [Install with an agent](#install-with-an-agent) · [Manual setup](#manual-setup) · [Report a problem](#help-and-feedback)
+[Results](#what-the-tests-show) · [Reproduce](evals/README.md) · [Install with an agent](#install-with-an-agent) · [Manual setup](#manual-setup) · [Report a problem](#help-and-feedback)
 
 **Fictional input**
 
@@ -43,6 +43,8 @@ We tested the preview on 12,960 short fictional conversations. Half contained la
 A separate stress test focused on nicknames, repeated mentions and Russian and Ukrainian patronymics. The preview fully covered **28 of 30** positive conversations, compared with **29 of 30** for v5.9. It missed both mentions of one English nickname. That difference matters when a single surviving reference can identify someone.
 
 These tests reuse templates and measure synthetic names only. They cannot tell you how often the tool catches other PII in real conversations or whether someone can be identified from context. A text scanner cannot recover words omitted by speech recognition. See the [acceptance report](docs/acceptance.md) for the full results and limitations.
+
+**[Reproduce the results](evals/README.md)** with the seeded generator, scorer and 60 separate stress cases. The evaluation companion runs offline against the released wheel. It includes fictional examples only.
 
 ## Install with an agent
 
@@ -91,7 +93,7 @@ grep '  confide_pii_wide-0\.2\.0a1-py3-none-any\.whl$' SHA256SUMS | shasum -a 25
 
 ### Build from source
 
-Use the extracted source ZIP or clone the [repository](https://github.com/glebis/confide-pii) at tag `v0.2.0a1` with `git clone --branch v0.2.0a1 --single-branch https://github.com/glebis/confide-pii.git source`. Start at the source root. Use CPython 3.10 and a fresh source tree with standard 0644 file permissions to reproduce the wheel. This step installs build tools from a package index.
+Use the extracted source ZIP or clone the [repository](https://github.com/glebis/confide-pii) at tag `v0.2.0a1` with `git clone --branch v0.2.0a1 --single-branch https://github.com/glebis/confide-pii.git source`. Start at the tagged source root. The current development README changes the wheel metadata, so use the exact tag for checksum verification. Use CPython 3.10 and a fresh source tree with standard 0644 file permissions to reproduce the wheel. This step installs build tools from a package index.
 
 ```sh
 set -eu
